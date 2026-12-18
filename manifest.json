@@ -1,0 +1,20 @@
+{
+  "name": "Fsociety",
+  "short_name": "Fsociety",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b2a5c",
+  "theme_color": "#0b2a5c",
+  "icons": [
+    {
+      "src": "mascara.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "mascara.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
